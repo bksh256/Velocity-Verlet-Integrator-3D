@@ -18,4 +18,3 @@ dist_max = 10
 # System Configuration
 system_type = star-planet
 mode = close
-
